@@ -10,38 +10,36 @@ Full Stack Developer (MERN + TypeScript) and Systems Architect focused on reliab
 
 ## Featured Repositories
 
-### 1) vmDevWeb
-Personal developer platform and portfolio ecosystem.
+### 1) StockReserv
+Event-driven inventory reservation service built around strict stock invariants and failure-safe concurrency.
 
-- Repo: https://github.com/Tiggreee/vmDevWeb
-- Live: https://vmdev.lat
-- Stack: HTML, CSS, JavaScript, Node.js
+- Repo: https://github.com/Tiggreee/StockReserv
+- Stack: Java 21, Spring Boot, Kafka, PostgreSQL, React, TypeScript
 
-### 2) FacturAutentico
-CFDI 4.0 invoicing system for real business operations.
+### 2) SAMLvmDev (Azure-ready)
+Enterprise SAML 2.0 Service Provider with multi-tenant routing, strong assertion validation, and production deployment path.
 
-- Repo: https://github.com/Tiggreee/FacturAutentico
-- Live: https://tiggreee.github.io/FacturAutentico/
-- Stack: React, Vite, Node.js, Express
+- Repo: https://github.com/Tigre-Labs/SAMLvmDev
+- Stack: TypeScript, Fastify, Redis, PostgreSQL, SAML 2.0, Azure Container Apps
 
-### 3) mindtrack-ai
-Semantic project management with persistent context and LLM integration.
+### 3) TigerLab Private Engine
+Autonomous product and operations engine with delivery gates, agent orchestration, and continuous governance controls.
 
-- Repo: https://github.com/Tiggreee/mindtrack-ai
-- Stack: Next.js, TypeScript, PostgreSQL, Prisma, pgvector, Ollama
+- Repo: https://github.com/Tigre-Labs/tiger-lab-private
+- Stack: Node.js, TypeScript, workflow automation, CI/CD quality gates
 
-### 4) sentrylog
-Security-oriented monitoring dashboard with full-stack architecture.
+### 4) Triple_Island
+Production web platform with headless CMS integration, operational reservation flow, and cloud deployment in Azure.
+
+- Repo: https://github.com/Tiggreee/Triple_Island
+- Live: https://triple-island.vercel.app/
+- Stack: Next.js 16, TypeScript, WordPress headless, HubSpot, Azure Container Apps
+
+### 5) sentrylog
+Security-oriented event tracking and alerting architecture with relational modeling and operator workflow foundations.
 
 - Repo: https://github.com/Tiggreee/sentrylog
 - Stack: React, Node.js, Express, PostgreSQL
-
-### 5) TriApp-Frontend
-Frontend product experience with modular features and API integration.
-
-- Repo: https://github.com/Tiggreee/TriApp-Frontend
-- Live: https://tri-app-frontend.vercel.app/music
-- Stack: React, Vite, Node.js backend integration
 
 ## Working Style
 
