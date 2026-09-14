@@ -22,20 +22,14 @@ Enterprise SAML 2.0 Service Provider with multi-tenant routing, strong assertion
 - Repo: https://github.com/Tigre-Labs/SAMLvmDev
 - Stack: TypeScript, Fastify, Redis, PostgreSQL, SAML 2.0, Azure Container Apps
 
-### 3) TigerLab Private Engine
-Autonomous product and operations engine with delivery gates, agent orchestration, and continuous governance controls.
-
-- Repo: https://github.com/Tigre-Labs/tiger-lab-private
-- Stack: Node.js, TypeScript, workflow automation, CI/CD quality gates
-
-### 4) Triple_Island
+### 3) Triple_Island
 Production web platform with headless CMS integration, operational reservation flow, and cloud deployment in Azure.
 
 - Repo: https://github.com/Tiggreee/Triple_Island
 - Live: https://triple-island.vercel.app/
 - Stack: Next.js 16, TypeScript, WordPress headless, HubSpot, Azure Container Apps
 
-### 5) sentrylog
+### 4) sentrylog
 Security-oriented event tracking and alerting architecture with relational modeling and operator workflow foundations.
 
 - Repo: https://github.com/Tiggreee/sentrylog
