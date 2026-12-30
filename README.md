@@ -52,5 +52,7 @@ Security-oriented event tracking and alerting architecture with relational model
 ## Contact
 
 - Email: tiggreee@vmdev.lat
+- WhatsApp: [+52 443 722 0983](https://wa.me/524437220983)
+- LinkedIn: [victor-salgado-fullstack](https://www.linkedin.com/in/victor-salgado-fullstack)
 - Location: Morelia, México
 - Availability: Remote-ready
